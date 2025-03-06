@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Poppins:wght@400;600&display=swap');
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e1e1e, #2d2d2d);
+  color: #fff;
+}
+
+.clock {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 60vw;
+  height: 60vh;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.clock:hover {
+  transform: translateY(-5px);
+}
+
+.display {
+  font-family: 'Roboto Mono', monospace;
+  color: #fff;
+  font-size: 4rem;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.button {
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  font-family: 'Poppins', sans-serif;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button.mode {
+  background: linear-gradient(45deg, #9c27b0, #673ab7);
+}
+
+.button.mode:hover {
+  background: linear-gradient(45deg, #8e24aa, #5e35b1);
+}
+
+.button#startStop {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+}
+
+.button#startStop:hover {
+  background: linear-gradient(45deg, #43a047, #388e3c);
+}
+
+.button.reset {
+  background: linear-gradient(45deg, #f44336, #e53935);
+}
+
+.button.reset:hover {
+  background: linear-gradient(45deg, #e53935, #d32f2f);
+}
+
+.button.lap {
+  background: linear-gradient(45deg, #2196F3, #1976D2);
+}
+
+.button.lap:hover {
+  background: linear-gradient(45deg, #1e88e5, #1565c0);
+}
+
+.timer-input {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.timer-input input {
+  width: 70px;
+  padding: 12px;
+  font-size: 1.3rem;
+  font-family: 'Roboto Mono', monospace;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.timer-input input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.timer-input input::-webkit-inner-spin-button,
+.timer-input input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.timer-input input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.laps-container {
+  width: 80%;
+  max-height: 150px;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.lap-time {
+  color: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  font-family: 'Roboto Mono', monospace;
+  transition: transform 0.2s ease;
+}
+
+.lap-time:hover {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Scrollbar styling */
+.laps-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.laps-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.laps-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+/* Animation for running timer/stopwatch */
+@keyframes running-animation {
+  0% { text-shadow: 0 0 20px rgba(255, 255, 255, 0.3); }
+  50% { text-shadow: 0 0 30px rgba(255, 255, 255, 0.5); }
+  100% { text-shadow: 0 0 20px rgba(255, 255, 255, 0.3); }
+}
+
+.display.running {
+  animation: running-animation 2s infinite;
+}

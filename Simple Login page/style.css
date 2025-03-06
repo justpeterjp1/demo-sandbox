@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url(/Background.jpg) no-repeat center center/cover;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  height: 100vh;
+}
+.container{
+  width: 55%;
+  height: 75%;
+  margin: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  box-shadow: 0 0 4px white;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+.form {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.input-field {
+  position: relative;
+  height: 45px;
+  width: 85%;
+  margin-bottom: 15px;
+}
+.input-field input {
+  width: 100%;
+  height: 100%;
+  padding: 0 30px;
+  font-size: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 5px;
+}
+.form-heading {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: azure;
+  text-align: center;
+  width: 100%;
+}
+input[type='text'], input[type='password'] {
+width: 90%;
+margin-bottom: 20px;
+margin-right: 10px;
+padding: 12px;
+border: solid 1px rgba(0, 0, 0, 0.5);
+border-radius: 20px;
+background-color: rgba(0, 0, 0, 0.5);
+color: white;
+font-size: medium;
+}
+
+
+input[type='checkbox'] {
+  display: inline-block;
+  padding: 4px;
+  margin: 4px;
+  size: 2rem;
+}
+input[type='checkbox']:hover {
+  cursor: pointer;
+}
+p, label{
+  color: azure;
+  font-size: 1.1rem;
+}
+.btn {
+  width: 85%;
+  padding: 10px;
+  margin: 15px 0;
+  background-color: aquamarine;
+  border-radius: 5px;
+}
+.btn:hover {
+  cursor: pointer;
+  background-color: blueviolet;
+  width: 91%;
+}
+.register-link{
+  text-align: center;
+  text-decoration: none;
+  color: aquamarine;
+
+}
+
+.password-reset {
+  display: block;
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+  text-decoration: none;
+  color: aquamarine;
+
+}
+a {
+  color: aquamarine;
+}
+a:hover {
+  color: blueviolet;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
