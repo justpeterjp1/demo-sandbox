@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Exchange App</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="light">
+    <!-- Navbar -->
+    <div class="navbar">
+      <h1>Exchange Platform</h1>
+      <button onclick="window.location.href='history.html'" id="historyButton">Transaction History</button>
+      <button id="themeToggle">Dark Mode</button>
+    </div>
+  
+    <!-- Hero Section -->
+    <section class="hero">
+      <h2>Seamless Currency Exchange</h2>
+      <p>Experience fast, secure, and efficient exchanges with our platform.</p>
+      <button id="getStarted">Get Started</button>
+    </section>
+  
+    <!-- Exchange Section -->
+    <section class="exchange-section" id="exchangeSection" style="display: none;">
+      <label for="fromCurrency">You send:</label>
+      <select id="fromCurrency">
+        <option value="BTC">Bitcoin (BTC)</option>
+        <option value="ETH">Ethereum (ETH)</option>
+        <option value="USDT">Tether (USDT)</option>
+      </select>
+      <input type="number" id="amount" placeholder="Enter amount">
+  
+      <div class="form-group">
+        <label for="toCurrency">You receive:</label>
+        <select id="toCurrency">
+          <option value="BTC">Bitcoin (BTC)</option>
+          <option value="ETH">Ethereum (ETH)</option>
+          <option value="USDT">Tether (USDT)</option>
+        </select>
+        <input type="text" id="receivedAmount" readonly class="form-input received-amount" placeholder="0.000">
+      </div>
+      <button id="confirmButton">Confirm</button>
+  
+      <h2 id="result"></h2>
+    </section>
+  
+    <!-- Footer -->
+    <footer class="footer">
+      &copy; 2025 Exchange Platform. All rights reserved.
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>
